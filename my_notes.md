@@ -45,7 +45,18 @@ git config --global -e
     acp = "!f() { git add . && git commit -m \"$1\" && git push origin main; }; f"
 ```
 
-### pull from upstream repo while defaulting to their (changed) versions of files
+### pull from upstream repo while defaulting to their (changed) versions of files       
 ```
 git pull upstream main -X theirs
+```
+
+### bash curl command, GET request from specified url
+#### -H part means to accept any data type in return
+```
+curl -X GET "http://127.0.0.1:8000/books" -H "accept: */*"
+```
+
+### powershell version (just add curl.exe)
+```
+curl.exe -X GET "http://127.0.0.1:8000/books" -H "accept: */*"
 ```
