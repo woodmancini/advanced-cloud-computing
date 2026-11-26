@@ -60,3 +60,9 @@ curl -X GET "http://127.0.0.1:8000/books" -H "accept: */*"
 ```
 curl.exe -X GET "http://127.0.0.1:8000/books" -H "accept: */*"
 ```
+
+### -s flag actually prints print() statements inside pytests
+#### (by default pytest hides stdout output)
+```
+python -m pytest --quiet -s
+```
