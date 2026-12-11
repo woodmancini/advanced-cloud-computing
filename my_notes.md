@@ -1,4 +1,4 @@
-## bash command to delete all .venv folders starting from cwd:
+### bash command to delete all .venv folders starting from cwd:
 ```
 find . -type d -name ".venv" -prune -exec rm -rf {} +
 ```
@@ -24,12 +24,12 @@ rm -rf: The standard Linux remove command. -r (recursive) is required to delete 
 find . -type d -name ".venv"
 ```
 
-## show only directories in cwd:
+### show only directories in cwd:
 ```
 ls -d */
 ```
 
-#### double up single quotes to escape them in SQL strings:
+### double up single quotes to escape them in SQL strings:
 ```
 'Gravity''s Rainbow'
 ```
@@ -65,4 +65,30 @@ curl.exe -X GET "http://127.0.0.1:8000/books" -H "accept: */*"
 #### (by default pytest hides stdout output)
 ```
 python -m pytest --quiet -s
+```
+
+### conda stuff:
+```
+conda create --name myenv python=3.15
+conda activate myenv
+pip install -r requirements.txt
+conda deactivate
+conda install python=3.15
+conda env list
+```
+
+### address of own computer port 8000
+```
+http://127.0.0.1:8000/
+```
+
+### run pytest suite
+```
+python -m pytest -q
+```
+
+### remove tracked files from git
+```
+git rm --cached path/to/your_file.db
+git rm -r --cached __pycache__
 ```
