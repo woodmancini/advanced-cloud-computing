@@ -74,3 +74,35 @@ git push -u origin main
 
 * -M (short for --move --force). Moves (renames) your current branch to the new name you provide. The capital -M forces the rename even if a branch named main already exists locally, overwriting it. (A lowercase -m will rename the branch safely without overwriting an existing one.)
 * -u (or --set-upstream). Links your local main branch to the remote main branch. Because of this flag, you can simply run git push or git pull in the future without typing origin main every time.
+
+### -s flag actually prints print() statements inside pytests
+(by default pytest hides stdout output)
+```
+python -m pytest --quiet -s
+```
+
+### conda stuff:
+```
+conda create --name myenv python=3.15
+conda activate myenv
+pip install -r requirements.txt
+conda deactivate
+conda install python=3.15
+conda env list
+```
+
+### address of own computer port 8000
+```
+http://127.0.0.1:8000/
+```
+
+### run pytest suite
+```
+python -m pytest -q
+```
+
+### remove tracked files from git
+```
+git rm --cached path/to/your_file.db
+git rm -r --cached __pycache__
+```
