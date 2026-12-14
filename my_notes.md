@@ -1,4 +1,4 @@
-## bash command to delete all .venv folders starting from cwd:
+### bash command to delete all .venv folders starting from cwd:
 ```
 find . -type d -name ".venv" -prune -exec rm -rf {} +
 ```
@@ -24,12 +24,12 @@ rm -rf: The standard Linux remove command. -r (recursive) is required to delete 
 find . -type d -name ".venv"
 ```
 
-## show only directories in cwd:
+### show only directories in cwd:
 ```
 ls -d */
 ```
 
-#### double up single quotes to escape them in SQL strings:
+### double up single quotes to escape them in SQL strings:
 ```
 'Gravity''s Rainbow'
 ```
@@ -60,3 +60,17 @@ curl -X GET "http://127.0.0.1:8000/books" -H "accept: */*"
 ```
 curl.exe -X GET "http://127.0.0.1:8000/books" -H "accept: */*"
 ```
+
+### create new repo and link to github:
+```
+echo "# piazza-acc-coursework" >> README.md
+git init
+git add README.md
+git commit -m "first commit"
+git branch -M main
+git remote add origin https://github.com/woodmancini/piazza-acc-coursework.git
+git push -u origin main
+```
+
+* -M (short for --move --force). Moves (renames) your current branch to the new name you provide. The capital -M forces the rename even if a branch named main already exists locally, overwriting it. (A lowercase -m will rename the branch safely without overwriting an existing one.)
+* -u (or --set-upstream). Links your local main branch to the remote main branch. Because of this flag, you can simply run git push or git pull in the future without typing origin main every time.
